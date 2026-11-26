@@ -1,0 +1,13 @@
+{
+  "name": "eventconnect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EventConnect - Event Workforce and Staffing Marketplace",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
